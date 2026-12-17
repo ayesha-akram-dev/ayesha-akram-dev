@@ -61,6 +61,6 @@ A few of them:
 
 `Python 3.10–3.13` · `pytest` · `ruff` · GitHub Actions matrix CI · `asyncio` · `concurrent.futures` · `contextvars` · `ast` · `subprocess` · POSIX `rlimit` · event sourcing · JSON Schema · bootstrap and permutation tests
 
-**1,064 tests. No runtime dependencies in any of the ten.**
+**1,158 tests. No runtime dependencies in any of the ten.**
 
 [LinkedIn](https://www.linkedin.com/in/ayesha-akram-dev/) · Lahore, Pakistan
